@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+  #menu {
+    display: none;
+  }
+/*   
+  #menu:checked ~ .content {
+    margin-left: 250px;
+    } */
+  .menu-btn {
+    font-size: 30px;
+    cursor: pointer;
+    padding: 15px;
+    position: fixed;
+    z-index: 2;
+  }
+  #menu:checked ~ .menu-btn {
+    color: white;
+    /* transform: rotate(90deg); */
+  }
+
+  .sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #0f1111;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1;
+  }
+    #menu:checked ~ .sidebar {
+    width: 250px;
+    }
+
+  .sidebar a {
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+    display: block;
+    transition: 0.2s;
+  }
+  .sidebar a:hover {
+    background: #575757;
+  }
+  .content {
+    padding: 20px;
+    transition: margin-left 0.3s;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Checkbox controls the menu -->
+  <input type="checkbox" id="menu">
+  <label for="menu" class="menu-btn">☰</label>
+  <div class="sidebar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+
+</body>
+</html>
